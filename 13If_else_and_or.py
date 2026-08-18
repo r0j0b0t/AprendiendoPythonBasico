@@ -1,33 +1,28 @@
-#Condicionales
+# Clase de condicionales if, else, elseif, or pass
 
-#If
+#Declaramos variables
 x = 10
-y = 20
-z = 30
+y = 8
+z = 10
 
-if (x>y):
-    print("x es mayor que y")
-elif (x == y):
-    print("Ambos son iguales")
+if (x == z and x < y ):
+    print("Una de las condiciones se ejecuto")
+    print("x es igual a z")
+    print("z es menor a y")
+elif (y > z):
+    print("y es mayor a z")
 else:
-    print("Ninguna de las codiciones anteriores se cumplio ")
+    print("Ninguna condicion se ha cumplido")
 
-print("############################")
-a = "Python"
-b = "Javascript"
-c = "C++"
-d = "Javascript"
+print("########### Este es otro bloque de codigo #########")
 
-if (b == d):
-    print("Se cumplio la primera condicion")
-    if(b == c):
-        print("Se cumplio la segunda condicion")
+# A continuacion realizamos otro bloque de codigo, con la base original, considerando un if anidado
+
+if (x == z):
+    print("X es igual a z")
+    if (x < y):
+        print("x es menor que y")
     else:
-        print("procedo a retirarme, no se cumplieron dos condiciones")
+        print("x es mayor que y")
 else:
-    print("me estoy retirando definitivamente")
-
-##Podemos colocar
-
-if(c == d):
-    pass # Permite que el programa puede avanzar, no ejecuta nada mas ni evalua
+    print("x es diferente de z")
